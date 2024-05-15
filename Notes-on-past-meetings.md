@@ -8,13 +8,13 @@
 
 _Using MA lines of the model plant Arabidopsis thaliana, van der Graaf et al.  (2015) estimated the rate at which single cytosines in CG context gain methylation (gain rate α) at 2.56 · 10−4 per generation per haploid methylome and the loss of methylation (loss rate β) at 6.30 · 10−4 per generation per haploid methylome. These rates are about 5 orders of magnitude higher than the genetic mutation rate of 6.95 · 10−9 calculated for A. thaliana by Weng et al. (2019)._
 
-_Here, we provide the first estimates of regions-level epimutation rates in the model plant A.  thaliana. Our results  show that **the rate and spectrum of region-level epimutations are similar to that observed for single CG epimutations**.
+_Here, we provide the first estimates of regions-level epimutation rates in the model plant A.  thaliana. Our results  show that **the rate and spectrum of region-level epimutations are similar to that observed for single CG epimutations**._
 
-Not just windows:  A Regions are constructed by iteratively concatenating cytosines (and later clusters of cytosines) if they are less than 185 bp apart and their combined regions size does not exceed 185 bps (blue line on the left). Clusters further apart than 185 bp are kept separate (blue line on the right). The process starts with the cytosines that are closest together and iterates through increasing distances.
-_
+_Not just windows:  A Regions are constructed by iteratively concatenating cytosines (and later clusters of cytosines) if they are less than 185 bp apart and their combined regions size does not exceed 185 bps (blue line on the left). Clusters further apart than 185 bp are kept separate (blue line on the right). The process starts with the cytosines that are closest together and iterates through increasing distances._
 
-_We called methylation status in regions using a function from the package METHimpute, an algorithm based on a hidden Markov model (HMM) (Taudt et al. 2018) that takes the number of methylated and unmethylated reads as input to call methylation status. Utilizing the function call Methylation, each region was assigned to one of the three methylation status calls: unmethylated (U), methylated (M), or intermediate (I). Methylation status calls were measured by the maximum posterior probability of the HMM. (...) Finally, we explored the methylation levels and status calls per region. As expected, **methylation levels (methylated reads/total reads) of most U regions were 0,  while the levels of M regions peaked around 0.9 and methylation levels of I regions varied between 0.1 and 0.7**.
-_
+
+_We called methylation status in regions using a function from the package METHimpute, an algorithm based on a hidden Markov model (HMM) (Taudt et al. 2018) that takes the number of methylated and unmethylated reads as input to call methylation status. Utilizing the function call Methylation, each region was assigned to one of the three methylation status calls: unmethylated (U), methylated (M), or intermediate (I). Methylation status calls were measured by the maximum posterior probability of the HMM. (...) Finally, we explored the methylation levels and status calls per region. As expected, **methylation levels (methylated reads/total reads) of most U regions were 0,  while the levels of M regions peaked around 0.9 and methylation levels of I regions varied between 0.1 and 0.7**._
+
 
 Takehome messages:
 * Epimutation rates for single cytosines estimated at (gain) 2.56*10E-4 (loss) 6.3*10E-4 [Graaf et al 2015]
