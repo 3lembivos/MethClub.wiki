@@ -1,3 +1,13 @@
-Welcome to the MethClub wiki!
+# Welcome to the MethClub wiki!
 
-We read and discuss research on DNA methylation in plants.
+We read and discuss research on DNA methylation in plants. 
+
+## Meeting schedule
+
+### Upcoming meetings:
+- May 29, 2024
+
+### Past meetings:
+- May 15, 2024
+- May 2, 2024
+- April 17, 2024
