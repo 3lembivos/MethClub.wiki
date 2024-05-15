@@ -3,6 +3,7 @@
 # May 15, 2024
 
 [Region-level epimutation rates in Arabidopsis thaliana (2021)](https://www.nature.com/articles/s41437-021-00441-w)
+![image](https://github.com/3lembivos/MethClub/assets/65849670/7565a447-f993-4273-bd79-1c5c28beff39)
 
 (Following text fragments are copied 1:1 from the publication above)
 
